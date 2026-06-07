@@ -1,0 +1,33 @@
+:root[data-theme="dark"] .success-message {
+  background-color: var(--success-bg);
+  color: var(--success-text);
+  border-color: rgba(187, 247, 208, 0.25);
+}
+
+:root[data-theme="dark"] .doctor-card h3,
+:root[data-theme="dark"] .doctor-card p,
+:root[data-theme="dark"] .appointment-card h3,
+:root[data-theme="dark"] .appointment-card p,
+:root[data-theme="dark"] .hospital-card h3,
+:root[data-theme="dark"] .hospital-card p,
+:root[data-theme="dark"] .services h2,
+:root[data-theme="dark"] .trending h2,
+:root[data-theme="dark"] .hero h1 {
+  color: var(--primary);
+}
+
+:root[data-theme="dark"] .doctor-card p,
+:root[data-theme="dark"] .service-card p,
+:root[data-theme="dark"] .footer-nav a,
+:root[data-theme="dark"] .hero p,
+:root[data-theme="dark"] .appointment-form label {
+  color: var(--muted);
+}
+
+:root[data-theme="dark"] .doctor-card .rating,
+:root[data-theme="dark"] .doctor-card a.btn,
+:root[data-theme="dark"] .doctor-card a.btn:hover,
+:root[data-theme="dark"] .cta .btn {
+  filter: saturate(1.05);
+}
+

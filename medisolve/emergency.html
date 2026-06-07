@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MediSolve | Emergency</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script defer src="assets/js/app.js"></script>
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <div class="logo"><a href="index.html">MediSolve</a></div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="doctors.html">Doctors</a>
+        <a href="diagnosis.html">Diagnosis</a>
+        <a href="hospitals.html">Nearby Hospitals</a>
+        <a href="appointments.html">Appointments</a>
+        <a href="tips.html">Tips</a>
+        <a href="about.html">About</a>
+        <a href="emergency.html" class="active">Emergency</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch to dark mode">🌙</button>
+
+    </div>
+  </header>
+
+  <!-- Main content -->
+  <main class="emergency-page">
+    <div class="container" style="max-width:800px; margin:2rem auto;">
+      <h1>Emergency SOS</h1>
+      <p style="margin-top:1rem; font-size:1rem; color:#555;">In case of a medical or other emergency, please use one of the following contact numbers. Click the button to call directly.</p>
+      <div style="margin-top:1.5rem; display:flex; flex-wrap:wrap; gap:1rem;">
+        <a href="tel:102" class="btn" style="background-color:#dc3545; color:#fff; padding:1rem 1.5rem; border-radius:6px; font-size:1.1rem; text-decoration:none; flex:1 1 200px; text-align:center;">🚑 Ambulance (102)</a>
+        <a href="tel:100" class="btn" style="background-color:#ffc107; color:#000; padding:1rem 1.5rem; border-radius:6px; font-size:1.1rem; text-decoration:none; flex:1 1 200px; text-align:center;">👮 Police (100)</a>
+        <a href="tel:101" class="btn" style="background-color:#fd7e14; color:#fff; padding:1rem 1.5rem; border-radius:6px; font-size:1.1rem; text-decoration:none; flex:1 1 200px; text-align:center;">🔥 Fire (101)</a>
+        <a href="tel:112" class="btn" style="background-color:#20c997; color:#fff; padding:1rem 1.5rem; border-radius:6px; font-size:1.1rem; text-decoration:none; flex:1 1 200px; text-align:center;">📞 National Emergency (112)</a>
+      </div>
+      <h2 style="margin-top:2rem; color:#0b3d91;">Basic First Aid Tips</h2>
+      <ul style="margin-top:0.5rem; padding-left:1.5rem; color:#555;">
+        <li>Remain calm and call for professional help immediately.</li>
+        <li>If someone is bleeding, apply gentle pressure with a clean cloth.</li>
+        <li>For burns, run cool (not cold) water over the area for several minutes.</li>
+        <li>If a person is unconscious but breathing, place them in the recovery position and monitor their breathing.</li>
+        <li>Do not give an unconscious person anything to eat or drink.</li>
+        <li>Always seek medical help even if injuries seem minor.</li>
+      </ul>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="currentYear"></span> MediSolve India. All rights reserved.</p>
+      <nav class="footer-nav">
+        <!-- Mirror the full navigation including appointments -->
+        <a href="index.html">Home</a>
+        <a href="doctors.html">Doctors</a>
+        <a href="diagnosis.html">Diagnosis</a>
+        <a href="hospitals.html">Nearby Hospitals</a>
+        <a href="appointments.html">Appointments</a>
+        <a href="tips.html">Tips</a>
+        <a href="about.html">About</a>
+        <a href="emergency.html">Emergency</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

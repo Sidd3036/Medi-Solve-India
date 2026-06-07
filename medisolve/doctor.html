@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MediSolve | Doctor Profile</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <!-- Load global doctors data -->
+  <script src="assets/data/doctors.js"></script>
+  <script defer src="assets/js/app.js"></script>
+  <script defer src="assets/js/doctor.js"></script>
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <div class="logo"><a href="index.html">MediSolve</a></div>
+      <nav class="nav">
+        <!-- Consistent navigation across pages -->
+        <a href="index.html">Home</a>
+        <a href="doctors.html">Doctors</a>
+        <a href="diagnosis.html">Diagnosis</a>
+        <a href="hospitals.html">Nearby Hospitals</a>
+        <a href="appointments.html">Appointments</a>
+        <a href="tips.html">Tips</a>
+        <a href="about.html">About</a>
+        <a href="emergency.html">Emergency</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch to dark mode">🌙</button>
+
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="doctor-profile-page">
+    <div class="container" id="doctorProfileContainer">
+      <!-- Doctor profile will be injected here -->
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="currentYear"></span> MediSolve India. All rights reserved.</p>
+      <nav class="footer-nav">
+        <!-- Footer navigation mirrors header for easy access -->
+        <a href="index.html">Home</a>
+        <a href="doctors.html">Doctors</a>
+        <a href="diagnosis.html">Diagnosis</a>
+        <a href="hospitals.html">Nearby Hospitals</a>
+        <a href="appointments.html">Appointments</a>
+        <a href="tips.html">Tips</a>
+        <a href="about.html">About</a>
+        <a href="emergency.html">Emergency</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

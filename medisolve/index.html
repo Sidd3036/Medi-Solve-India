@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MediSolve India</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <!-- Load global doctors data -->
+  <script src="assets/data/doctors.js"></script>
+  <script defer src="assets/js/app.js"></script>
+  <script defer src="assets/js/home.js"></script>
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="header">
+    <div class="container">
+      <div class="logo"><a href="index.html">MediSolve</a></div>
+      <nav class="nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="doctors.html">Doctors</a>
+        <a href="diagnosis.html">Diagnosis</a>
+        <a href="hospitals.html">Nearby Hospitals</a>
+        <a href="appointments.html">Appointments</a>
+        <a href="tips.html">Tips</a>
+        <a href="about.html">About</a>
+        <a href="emergency.html">Emergency</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch to dark mode">🌙</button>
+
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-content">
+      <h1>Your Health, Our Priority</h1>
+      <p>Discover the best doctors, hospitals and medical services at your fingertips.</p>
+      <div class="search-bar">
+        <input type="text" id="searchInput" placeholder="Search for doctors, specializations or hospitals">
+        <button id="searchButton">Search</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories / Services Section -->
+  <section class="services">
+    <div class="container">
+      <h2>Our Services</h2>
+      <div class="service-cards">
+        <div class="service-card">
+          <span class="service-icon">🩺</span>
+          <h3>Consultation</h3>
+          <p>Book appointments with top specialists for in‑clinic or online consultations.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-icon">💊</span>
+          <h3>Medicine</h3>
+          <p>Order medicines online and get them delivered to your doorstep.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-icon">🔬</span>
+          <h3>Diagnostics</h3>
+          <p>Find diagnostic centres and book lab tests with ease.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-icon">🚑</span>
+          <h3>Emergency</h3>
+          <p>Get emergency services like ambulances and urgent care.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trending Doctors Section -->
+  <section class="trending">
+    <div class="container">
+      <h2>Top Doctors</h2>
+      <div class="doctor-cards" id="topDoctorsContainer">
+        <!-- Top doctor cards will be injected here by JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action -->
+  <section class="cta">
+    <div class="container">
+      <h2>Need a doctor now?</h2>
+      <p>Book an appointment with a specialist today and take control of your health.</p>
+      <a class="btn" href="doctors.html">Find Doctors</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="currentYear"></span> MediSolve India. Developed by @Tapasya Singh </p>
+      <nav class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="doctors.html">Doctors</a>
+        <a href="diagnosis.html">Diagnosis</a>
+        <a href="hospitals.html">Nearby Hospitals</a>
+        <a href="appointments.html">Appointments</a>
+        <a href="tips.html">Tips</a>
+        <a href="about.html">About</a>
+        <a href="emergency.html">Emergency</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

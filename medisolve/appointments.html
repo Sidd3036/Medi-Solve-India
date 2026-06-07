@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MediSolve | My Appointments</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script defer src="assets/js/app.js"></script>
+  <script defer src="assets/js/appointments.js"></script>
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <div class="logo"><a href="index.html">MediSolve</a></div>
+      <nav class="nav">
+        <!-- Updated navigation with new features -->
+        <a href="index.html">Home</a>
+        <a href="doctors.html">Doctors</a>
+        <a href="diagnosis.html">Diagnosis</a>
+        <a href="hospitals.html">Nearby Hospitals</a>
+        <a href="appointments.html" class="active">Appointments</a>
+        <a href="tips.html">Tips</a>
+        <a href="about.html">About</a>
+        <a href="emergency.html">Emergency</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch to dark mode">🌙</button>
+
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="appointments-page">
+    <div class="container">
+      <h1>My Appointments</h1>
+      <p>Here you can view or cancel your upcoming appointments.</p>
+      <div id="appointmentsContainer">
+        <!-- Appointments will be rendered here -->
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="currentYear"></span> MediSolve India. All rights reserved.</p>
+      <nav class="footer-nav">
+        <!-- Mirror the header navigation in the footer -->
+        <a href="index.html">Home</a>
+        <a href="doctors.html">Doctors</a>
+        <a href="diagnosis.html">Diagnosis</a>
+        <a href="hospitals.html">Nearby Hospitals</a>
+        <a href="appointments.html">Appointments</a>
+        <a href="tips.html">Tips</a>
+        <a href="about.html">About</a>
+        <a href="emergency.html">Emergency</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
